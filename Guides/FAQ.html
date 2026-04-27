@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EQ2Emu FAQ - EQ2Emu Wiki</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrapper">
+<nav class="sidebar">
+<div class="sidebar-header">
+<h2><a href="../home.html">EQ2Emu Wiki</a></h2>
+</div>
+<ul class="nav-list"><li><a href="../home.html">Home</a></li>
+<li><a href="../Guides.html">Guides</a></li>
+<li><a href="../Tools.html">Tools</a></li>
+<li><a href="../HistoricalReferences.html">Historical References</a></li>
+<li><a href="../Changelog.html">Changelog</a></li></ul>
+</nav>
+<main class="content">
+<div class="breadcrumb"><a href="../home.html">Home</a> &rsaquo; <a href="../Guides.html">Guides</a> &rsaquo; EQ2Emu FAQ</div>
+<article>
+<h1>EQ2Emulator (EQ2Emu) FAQ</h1>
+<div style="margin-top: 2em; padding: 1em; background-color: #f8f9fa; border-left: 4px solid #ffc107; font-size: 0.9em; line-height: 1.5;">
+  <strong style="display: block; margin-bottom: 0.5em;">⚠️ Disclaimer</strong>
+  <p style="margin: 0 0 0.5em 0;">
+    <em>EverQuest II</em> and all associated names, logos, characters, and artwork are trademarks and/or copyrighted materials of Daybreak Game Company LLC.
+    This project is a fan-made emulator designed for educational and preservation purposes. We are not affiliated with, endorsed by, or sponsored by Daybreak Game Company or any of its subsidiaries.
+    All players are responsible for acquiring the game client legally through authorized sources such as Steam.
+  </p>
+  <p style="margin: 0;">
+    EQ2Emu does not distribute or modify the official game client, nor does it accept donations or any form of payment.
+    Use of this emulator is entirely voluntary and at the discretion of the end user.
+  </p>
+</div>
+
+<h2>What is EQ2Emu?</h2>
+<p>EQ2Emu is a fan-made server project that lets anyone run their own EverQuest II server. EQ2Emu primarily focuses on recreating the classic game (circa 2004–2005) with options to add or customize content. The project is open-source (GPLv3) and community-driven.</p>
+<h2>How do I connect to play?</h2>
+<ol>
+<li>Choose a supported client (e.g. <em>Desert of Flames</em> or <em>Kingdom of Sky</em>).  See <a href="https://wiki.eq2emu.com/Guides/HowToPlay">How to Play</a> for more information.</li>
+<li>Edit the <code>eq2_default.ini</code> file in the client folder to include:
+   <code>cl_ls_address eq2emu.com</code></li>
+<li>Run <code>EverQuest2.exe</code>, then log in with any username and password. If it’s a new account, it will be auto-created.</li>
+</ol>
+<p>The <a href="https://wiki.eq2emu.com/Guides/HowToPlay">EQ2Emu wiki</a> has full instructions.</p>
+<h2>What game clients/eras are supported?</h2>
+<table>
+<thead>
+<tr>
+<th>Client</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Desert of Flames Trial (Jan 2006)</td>
+<td>✅ Recommended (Classic content)</td>
+</tr>
+<tr>
+<td>Kingdom of Sky (Feb 2006)</td>
+<td>✅ Supported</td>
+</tr>
+<tr>
+<td>Altar of Malice (2015)</td>
+<td>✅ Via Steam depot download</td>
+</tr>
+<tr>
+<td>Isle of Refuge (2005)</td>
+<td>⚠️ Beta support only, Boat &amp; Isle Zones Only as Client does not include other files.</td>
+</tr>
+</tbody>
+</table>
+<p>EQ2Emu focuses on Classic gameplay with some early expansion support.  See <a href="https://wiki.eq2emu.com/Guides/HowToPlay">How To Play</a> for more information on the clients.</p>
+<h2>How is EQ2Emu different from live EQII?</h2>
+<p>EQ2Emu runs older, community-maintained server code for EQ2 and primarily supports classic gameplay.  There is limited expansions or features supported post-2006. System requirements mirror those of the original client, and community contributions determine new features or content.</p>
+<h2>What are the system requirements?</h2>
+<ul>
+<li><strong>OS:</strong> Windows 7 64-bit or newer</li>
+<li><strong>CPU:</strong> Core 2 Duo / Athlon X2 or better</li>
+<li><strong>RAM:</strong> 6GB or more</li>
+<li><strong>GPU:</strong> DirectX 9-compatible</li>
+</ul>
+<p>To <strong>host a server</strong>, a Linux machine with multiple cores and 8GB+ RAM is recommended.</p>
+<h2>How do I create an account?</h2>
+<p>There is no registration page. Just launch the client, type in a new username/password combo, and the server will auto-create your account.</p>
+<h2>What common technical issues should I check?</h2>
+<ul>
+<li>Ensure <code>cl_ls_address</code> is set to <code>eq2emu.com</code> in <code>eq2_default.ini</code>.</li>
+<li><strong>AMD users</strong>: Some older clients crash on AMD CPUs. A special DLL is available on the wiki to fix this, see the <a href="https://wiki.eq2emu.com/Troubleshooting/EQ2Client">Troubleshooting</a> page.</li>
+<li><strong>Firewall/Antivirus</strong>: May block client-server connection. Check exceptions.  Ports (Login Server) 9100 and (World Server) 9001 over UDP are required for EverQuest 2.  Servers may use custom ports that could change this requirement.</li>
+</ul>
+<h2>Is EQ2Emu accepting donations or financial support?</h2>
+<p><strong>No. EQ2Emu is a fully self-funded fan project.</strong> We do not accept any donations, payments, or monetary assistance of any kind.</p>
+<p>Our goal is to preserve and emulate the classic EverQuest II experience for educational and archival purposes only. We are not affiliated with or endorsed by Daybreak Game Company or any of its subsidiaries. This project is strictly non-commercial and maintained by volunteers who fund the infrastructure and development themselves.</p>
+<p>We believe in respecting the rights of the original developers and are committed to keeping EQ2Emu purely community-driven and free.</p>
+<h2>How can I help or get involved?</h2>
+<p>EQ2Emu is open-source and welcomes contributions in:
+- Code (GitHub)
+- Quest scripting
+- Bug testing
+- Zone/NPC design</p>
+<p>Join the <a href="https://discord.gg/ZAnsSZkf7v">EQ2Emu Discord</a> or contribute via <a href="https://github.com/emagi/eq2emu">GitHub</a>.</p>
+<hr />
+<h1>Historical Context</h1>
+<p>EverQuest II launched in November 2004. EQ2Emu development began shortly after in 2005.</p>
+<h2>Original Class System (2004–2005)</h2>
+<ul>
+<li>Players began as <strong>Commoners</strong>.</li>
+<li>Arriving at Isle of Refuge choose an <strong>Archetype</strong> from <strong>Garven Tralk</strong> (Fighter, Mage, Priest, Scout).</li>
+<li>At level 10: Chose a <strong>Class</strong> (e.g. Fighter becomes Brawlers, Crusaders, Warriors).</li>
+<li>At level 20: Chose a <strong>Subclass</strong> (e.g. Warriors becomes Berserker or Guardian).</li>
+</ul>
+<h2>Post-KoS Class System (2006+)</h2>
+<p>With the <strong>Kingdom of Sky</strong> expansion (Live Update 19):
+- The Commoner and class stages were removed.
+- Players picked their final class at creation.</p>
+<p><strong>EQ2Emu</strong> focuses on the pre-KoS/classic structure but has partial support for newer systems.</p>
+<hr />
+<h1>Contributors &amp; Community Leads</h1>
+<p>Please note this table is a work in progress, many more contributors not included yet!!</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Role(s)</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Edgar1898 (LethalEncounter)</strong></td>
+<td>Former Lead Developer (2005 – 2011), Developer (2020 - 2021)</td>
+<td>Original EQ2Emu founder and core server coder. Former EQEmu developer.</td>
+</tr>
+<tr>
+<td><strong>Cadimiom</strong> (<strong>Emagi/Image</strong>)</td>
+<td>Developer (2005-2010), Developer (2020 - 2025)</td>
+<td>Early + Current dev alongside Edgar1898.  Founder of EQ2Emu with LethalEncounter, former EQEmu founder.</td>
+</tr>
+<tr>
+<td><strong>Acid1789</strong></td>
+<td>Developer (2005-2006)</td>
+<td><br/>Early Developer, original designer of the Packet Collector for EverQuest 2 and RC4 capture called "EverDump".  Later SOE Employee https://www.eqemulator.org/forums/showthread.php?p=133826 " The creator of EverDump (Acid1789) now works for SOE on EQ2 and he broke (fixed) the old method of getting the encryption key"</td>
+</tr>
+<tr>
+<td><strong>John Adams</strong></td>
+<td>Administrator / Project Lead / Developer</td>
+<td>Forum and coordination support.</td>
+</tr>
+<tr>
+<td><strong>Scribble</strong></td>
+<td>Project Lead &amp; Lua Scripts (2016)</td>
+<td>Developed and maintained server-side Lua scripting frameworks for custom servers</td>
+</tr>
+<tr>
+<td><strong>Cynnar</strong></td>
+<td>Project Lead &amp; Developer (2016 – 2024)</td>
+<td>Took over project leadership in 2016 and has since driven core development, world-building content, and supportive tooling—including the Movement Loop Generator, collaborative community.</td>
+</tr>
+<tr>
+<td><strong>Scatman</strong></td>
+<td>Developer / Community Contributor</td>
+<td>Involved in scripting and discussions.</td>
+</tr>
+<tr>
+<td><strong>Jabantiz</strong></td>
+<td>Developer</td>
+<td>Early code and technical contributions.</td>
+</tr>
+<tr>
+<td><strong>Zcoretri</strong></td>
+<td>Developer / PacketParser Developer (2009 – 2013)</td>
+<td>Early Contributor to Core Server, PacketParser enhancements, struct updates</td>
+</tr>
+<tr>
+<td><strong>Xinux</strong></td>
+<td>Developer</td>
+<td>Likely contributor to database and server systems.</td>
+</tr>
+<tr>
+<td><strong>theFoof</strong> (<strong>Smash</strong>)</td>
+<td>Community &amp; Dev Support</td>
+<td>Developer, Tooling, Content Scripting.</td>
+</tr>
+<tr>
+<td><strong>Techwizz</strong></td>
+<td>Developer</td>
+<td>Development, Documentation and Cross Platform Support.</td>
+</tr>
+<tr>
+<td><strong>Oakshire (Dorbin)</strong></td>
+<td>Content Developer</td>
+<td>Authored dozens of quests/zones. Key member in classic content restoration.</td>
+</tr>
+<tr>
+<td><strong>Devn00b</strong></td>
+<td>Project Manager / Developer / Quest Scripting (2020-2024)</td>
+<td>Authored Graystone scripts, classic NPC fixes.</td>
+</tr>
+<tr>
+<td><strong>LordPazuzu</strong></td>
+<td>Current Lead Content, AI / Mob Balance</td>
+<td>Tweaked combat AI and encounters.</td>
+</tr>
+<tr>
+<td><strong>Neveruary</strong></td>
+<td>Raid/Encounter Scripting</td>
+<td>Focus on epic and scripted battles.</td>
+</tr>
+<tr>
+<td><strong>Tyrbo</strong></td>
+<td>Development Front End (2016)</td>
+<td>Designed and implemented front-end features for the Stitch PvP server interface</td>
+</tr>
+<tr>
+<td><strong>Ememjr</strong></td>
+<td>Perseverance Server Lead</td>
+<td>Built on EQ2Emu tech, classic zone restoration.</td>
+</tr>
+<tr>
+<td><strong>Patrikpatrik</strong></td>
+<td>Development Front End (2016)</td>
+<td>UI and front-end enhancements for EQ2Emu server interfaces</td>
+</tr>
+<tr>
+<td><strong>Sik San</strong></td>
+<td>Content Development (2016)</td>
+<td>Zone content creation, signage, and world-building contributions</td>
+</tr>
+<tr>
+<td><strong>SAweb</strong></td>
+<td>Core Stability Enhancements</td>
+<td>Contributed critical world-server stability patches and feature backports.</td>
+</tr>
+<tr>
+<td><strong>Diamente</strong></td>
+<td>Performance Tuning</td>
+<td>Optimized server loops and memory usage.</td>
+</tr>
+<tr>
+<td><strong>Andrew</strong></td>
+<td>Item &amp; Spawn Handling</td>
+<td>Enhanced item-loading code and improved spawn logic.</td>
+</tr>
+<tr>
+<td><strong>paulgh</strong></td>
+<td>Code Maintenance</td>
+<td>Continued bug-fix backports and repository upkeep.</td>
+</tr>
+<tr>
+<td><strong>Elcapototal</strong></td>
+<td>“The Exterminator”</td>
+<td>Known for aggressive memory-leak hunting and crash fixes.</td>
+</tr>
+<tr>
+<td><strong>EmulateS</strong></td>
+<td>Login &amp; Security (Tommy_Six_Pack)</td>
+<td>Hardened authentication paths and login-server robustness.</td>
+</tr>
+<tr>
+<td><strong>Bion</strong></td>
+<td>Parser Framework Creator</td>
+<td>Originated the PacketParser framework and data-import tools.</td>
+</tr>
+<tr>
+<td><strong>alfa</strong></td>
+<td>Schema Localization Lead</td>
+<td>Oversaw database schema translations.</td>
+</tr>
+<tr>
+<td><strong>Riven</strong></td>
+<td>Original DB Architect</td>
+<td>Built the initial MySQL schema and migration scripts.</td>
+</tr>
+<tr>
+<td><strong>chrrox</strong></td>
+<td>Connector &amp; Wrapper Author</td>
+<td>Wrote the C++ "New" MySQL wrapper.</td>
+</tr>
+<tr>
+<td><strong>Xanibunib</strong></td>
+<td>Quest Designer</td>
+<td>Authored numerous quest scripts and dialog handlers.</td>
+</tr>
+<tr>
+<td><strong>JCL</strong></td>
+<td>General Content Scripting</td>
+<td>Contributed various world-event and NPC scripts.</td>
+</tr>
+<tr>
+<td><strong>Nalandial</strong></td>
+<td>Loot Table Developer</td>
+<td>Designed advanced loot roll and distribution logic.</td>
+</tr>
+<tr>
+<td><strong>Kinase77</strong></td>
+<td>Event &amp; Spawn Scripting</td>
+<td>Built custom spawn triggers for world events.</td>
+</tr>
+<tr>
+<td><strong>lnxmnky</strong></td>
+<td>Packaging &amp; Deployment</td>
+<td>Managed Linux-based script packaging and distribution.</td>
+</tr>
+<tr>
+<td><strong>shadowdeamon01</strong></td>
+<td>NPC Behavior Scripting</td>
+<td>Focused on complex NPC AI behaviors and pathing.</td>
+</tr>
+<tr>
+<td><strong>l333</strong></td>
+<td>Code Quality &amp; Refactoring</td>
+<td>Performed Lua code cleanups and refactors.</td>
+</tr>
+<tr>
+<td><strong>Pesk</strong></td>
+<td>Tier 3 Data Collector</td>
+<td>Gathered high-detail packet and zone data sets.</td>
+</tr>
+<tr>
+<td><strong>Benas</strong></td>
+<td>Tier 1 Data Collector</td>
+<td>Collected core packet definitions and simple data.</td>
+</tr>
+<tr>
+<td><strong>Wdneq2</strong></td>
+<td>Tier 2 Data Collector</td>
+<td>Filled intermediate packet/schema sets.</td>
+</tr>
+<tr>
+<td><strong>Arremis</strong></td>
+<td>Tier 2 Data Collector</td>
+<td>Assisted in zone and spell data imports.</td>
+</tr>
+<tr>
+<td><strong>ilythor</strong></td>
+<td>Community Manager</td>
+<td>Moderated forums and coordinated community events.</td>
+</tr>
+<tr>
+<td><strong>link2009</strong></td>
+<td>Engagement Facilitator</td>
+<td>Sparked community discussions and kept forums active.</td>
+</tr>
+<tr>
+<td><strong>Aaden</strong></td>
+<td>Forum Moderator</td>
+<td>Assisted newcomers and enforced community guidelines.</td>
+</tr>
+<tr>
+<td><strong>techguy84</strong></td>
+<td>Technical Support</td>
+<td>Provided installation and troubleshooting help.</td>
+</tr>
+<tr>
+<td><strong>Enoex</strong></td>
+<td>Wiki Editor</td>
+<td>Maintained and updated the community knowledge base.</td>
+</tr>
+<tr>
+<td><strong>CrabClaw</strong></td>
+<td>Veteran Support</td>
+<td>Offered deep-dive technical answers on forums.</td>
+</tr>
+<tr>
+<td><strong>ZexisStryfe</strong></td>
+<td>PM &amp; Modeler</td>
+<td>Provided project management, 3D models, and protocol insights.</td>
+</tr>
+<tr>
+<td><strong>Rogean</strong></td>
+<td>Web &amp; Services Developer</td>
+<td>Developed and maintained web services and API endpoints.</td>
+</tr>
+<tr>
+<td><strong>Secrets</strong></td>
+<td>Disassembler Specialist</td>
+<td>Reverse-engineered client binaries and supplied packet documentation.</td>
+</tr>
+<tr>
+<td><strong>bolly</strong></td>
+<td>Wiki &amp; Design Consultant</td>
+<td>Contributed creative wiki layouts and UX improvements.</td>
+</tr>
+<tr>
+<td><strong>aza77</strong></td>
+<td>Early Code Tester</td>
+<td>Performed foundational test cases on initial builds.</td>
+</tr>
+<tr>
+<td><strong>ferthala</strong></td>
+<td>Early Bug Reporter</td>
+<td>Logged and tracked launch-phase issues.</td>
+</tr>
+<tr>
+<td><strong>ritojo</strong></td>
+<td>Community Evangelist</td>
+<td>Spread word-of-mouth and brought in early testers.</td>
+</tr>
+<tr>
+<td><strong>ichijin</strong></td>
+<td>Documentation Helper</td>
+<td>Assisted with early project documentation drafts.</td>
+</tr>
+</tbody>
+</table>
+</article>
+</main>
+</div>
+</body>
+</html>
